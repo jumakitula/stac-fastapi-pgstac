@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.5.0](https://github.com/stac-utils/stac-fastapi-pgstac/compare/7.4.3...7.5.0) (2026-12-14)
+
+
+### Features
+
+* allow passing extra asyncpg pool kwargs to connect_to_db ([#468](https://github.com/stac-utils/stac-fastapi-pgstac/issues/468)) ([ca6e418](https://github.com/stac-utils/stac-fastapi-pgstac/commit/ca6e418e51f0c17c288faf6e571caf08acb4c34f))
+
 ## [7.4.3](https://github.com/stac-utils/stac-fastapi-pgstac/compare/7.4.2...7.4.3) (2026-12-14)
 
 
